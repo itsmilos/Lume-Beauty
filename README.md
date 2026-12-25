@@ -50,6 +50,6 @@ src/
     mongodb.ts          # DB connection
     auth.ts             # NextAuth config
 
-👤 Author
+Author
 
 Milos Lazendic — github.com/itsmilos
